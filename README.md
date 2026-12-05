@@ -25,7 +25,7 @@ HyperStep is a side-workspace LSPosed module forked from [NeXtep](https://github
 
 ## Build
 
-See [docs/BUILDING.md](docs/BUILDING.md). Toolchain: Android SDK 35, JDK 17, Gradle 8.9, AGP 8.7.3.
+See [docs/BUILDING.md](https://github.com/hyperstep/HyperStep/blob/main/docs/BUILDING.md). Toolchain: Android SDK 35, JDK 17, Gradle 8.9, AGP 8.7.3.
 
 ```bash
 ./gradlew :app:assembleDebug
@@ -41,5 +41,5 @@ See [docs/BUILDING.md](docs/BUILDING.md). Toolchain: Android SDK 35, JDK 17, Gra
 
 ## Third-party components
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): libxposed API, AndroidX, Material Components, lunar-java (MIT).
+See [THIRD_PARTY_NOTICES.md](https://github.com/hyperstep/HyperStep/blob/main/THIRD_PARTY_NOTICES.md): libxposed API, AndroidX, Material Components, lunar-java (MIT).
 
